@@ -1,0 +1,10 @@
+.calculator { width: 320px;
+     background-color: #333;
+     }
+#display {
+     height: 60px; background: #eee;
+      text-align: right; 
+    }
+.buttons 
+{ display: grid; grid-template-columns: repeat(4, 1fr);
+     gap: 10px; }
